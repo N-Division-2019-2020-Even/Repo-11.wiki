@@ -57,7 +57,7 @@
 
 
 ## 7. Calculate cost estimation for the existing solution.
-###   The cost estimated will be around Rs1000 – Rs4000.
+###   The cost should be as low as possible.
 
 
 
