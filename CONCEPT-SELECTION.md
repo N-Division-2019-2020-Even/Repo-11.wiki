@@ -25,21 +25,21 @@
 |CONCEPT NO|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
 |----------|---------|-----------|-------------|
 |1|Art forms|-9|Unable to draw all the art forms|
-|1.|Portability|0|Same as datum|
-|1|Durability|6|It is more durable|
-|1|Low cost|8|It is made up aluminium rods|
+||Portability|0|Same as datum|
+||Durability|6|It is more durable|
+||Low cost|8|It is made up aluminium rods|
 |2|Art forms |18|It can draw all artforms and can write.|
-|2|Portability|7|Easily portable as body is made of aluminium.|
-|2|Durability|12|Highly durable|
-|2|Low cost|-4|Components are comparatively costly.|
+||Portability|7|Easily portable as body is made of aluminium.|
+||Durability|12|Highly durable|
+||Low cost|-4|Components are comparatively costly.|
 |3|Art forms|0|Capable of drawing only on curved surfaces.|
-|3|Portability|0|It is portable.|
-|3|Durability|0|It is durable.|
-|3|Low cost|0|It is less expensive|.
+||Portability|0|It is portable.|
+||Durability|0|It is durable.|
+||Low cost|0|It is less expensive|.
 |4|Art forms|9|It can draw few possible art forms
-|4|Portability|-7|It is comparatively less portable.
-|4|Durability|12|Highly durable
-|4|Low cost|-8|Components are costly
+||Portability|-7|It is comparatively less portable.
+||Durability|12|Highly durable
+||Low cost|-8|Components are costly
 
 
 
