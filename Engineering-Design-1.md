@@ -5,7 +5,7 @@
 |Should the machine be portable (size)?|Yes|Objective|
 |What type of pen do you want to use for drawing?|Marker, pen, sketch pens|Function|
 |What kind of art form do you want?|Few possible art forms|Objective|
-|What should be the screen size?|The screen should be of size 30cm by 45cm|Constraint|
+|What should be the base size?|The screen should be of size 30cm by 45cm|Constraint|
 |What kind of substrate do you want to use?|Cylinder|Constraint|
 |What kind of drawing bot do you need?|XY-Plotter|Function|
 |By what duration do you want it to be completed?|3 months|Constraint|
