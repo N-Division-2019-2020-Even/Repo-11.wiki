@@ -23,3 +23,7 @@
 # Final Assembly
 ![](https://github.com/N-Division-2019-2020-Even/Repo-11/blob/master/Screenshot%20(27).png)
 
+
+
+# Circuit Diagram
+![](https://github.com/N-Division-2019-2020-Even/Repo-11/blob/master/Circuit.png?raw=true)
