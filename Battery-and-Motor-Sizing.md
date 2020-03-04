@@ -16,4 +16,6 @@
 ### Maximum current drawn by a micro servo motor= 200 mA
 ## Total Current Drawn = (Current drawn by each motor * No of motors)* Running Time
 ### I = {(200 * 1)+(400 * 2)} * 8
-### I = 8000 mAH
+### I = 8 AH
+
+So, the proper battery to be used is 12V-12AH.
