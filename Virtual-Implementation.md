@@ -38,13 +38,13 @@
 # Bill Of Materials
 |Sl.No|Part Name|Material with which the part is made up of|Specifications of the part|Quantity required|Fabrication Process(If required)|
 |-|-|-|-|-|-|
-|1.|Base of Body|Acrylic Sheet|(30×42×2)cm|1|Cutting and bending|
+|1.|Base of Body|Acrylic Sheet|(30×42×2)cm|1|Laser Cutting and bending|
 |2.|Housing for Micro controller|Acrylic sheet|(10×10×10)cm|1|Laser Cutting|
 |3.|Pen Holder|Foam Sheet|Foam sheet of size (10×10)cm|1|---|
 |4.|Micro Servo motor|---|9 gm;360°;60 rpm|1|---|
 |5.|Stepper motor|---|60 rpm|2|---|
 |6.|Digital sensor (or IR sensor)|---|Small|1|---|
-|7.|L-Clamps|Steel/Acrylic Sheet|To hold stepper motor|2|Cutting and bending|
+|7.|L-Clamps|Steel|To hold stepper motor|3|---|
 |8.|Display screen|LCD|5 inches display|1|---|
 |9.|Buzzer (Mini)|Wired|90 DB|1|---|
 |10.|Stepper driver|---|A4988|2|---|
