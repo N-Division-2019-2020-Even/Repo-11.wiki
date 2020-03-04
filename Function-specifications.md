@@ -1,3 +1,4 @@
+### FUNCTION SPECIFICATIONS
 |FUNCTIONS|SPECIFICATIONS|
 |---------|--------------|
 |Pen|Pencil holder|It should move from 60 to 150 degrees.|
@@ -8,6 +9,7 @@
 |Error indication|The LED should glow and there should be a beep for 10 seconds.|
 |Indication of process completion|The message should be displayed for one minute.|
 |Size of the base of bot|The base should be of the dimensions 30cm*42cm.|
-|Size of the motor||	
-|Size of the battery||	
 
+
+### INTERACTION MATRIX
+![](https://github.com/N-Division-2019-2020-Even/Repo-11/blob/master/Interaction.png?raw=true)
