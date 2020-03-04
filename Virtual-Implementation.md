@@ -41,7 +41,7 @@
 |1.|Base of Body|Acrylic Sheet|(30×42×2)cm|1|Cutting and bending|
 |2.|Housing for Micro controller|Acrylic sheet|(10×10×10)cm|1|Laser Cutting|
 |3.|Pen Holder|Foam Sheet|Foam sheet of size (10×10)cm|1|---|
-|4.|Micro Servo motor|---|5gm-cm; 360°|1|---|
+|4.|Micro Servo motor|---|9 gm;360°;60 rpm|1|---|
 |5.|Stepper motor|---|60 rpm|2|---|
 |6.|Digital sensor (or IR sensor)|---|Small|1|---|
 |7.|L-Clamps|Steel/Acrylic Sheet|To hold stepper motor|2|Cutting and bending|
@@ -49,10 +49,12 @@
 |9.|Buzzer (Mini)|Wired|90 DB|1|---|
 |10.|Stepper driver|---|A4988|2|---|
 |11.|Micro controller|Arduino Mega|AT2560|1|---|
-|12.|Screws|Steel|40 cm in length|3|---|
-|13.|Nuts|Steel|40 cm|20|---|
+|12.|Screws|Steel|40 mm in length|3|---|
+|13.|Nuts|Steel|40 mm|3|---|
 |14.|Rubber Bands|---|Small|30|---|
 |15.|LED bulb|---|Small|1|---|
 |16.|Wires|---|---|1|---|
 |17.|Male to Male Connector Wires|---|---|30|---|
 |18.|Female to Male Connector Wires|---|---|40|---|
+|19.|Battery|---|12 V|1|---|
+|20.|Screws|Steel|10mm,20mm|25 each|---|
