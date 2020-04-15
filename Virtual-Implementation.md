@@ -42,6 +42,19 @@
 
 
 # Flowchart
+## Subsystem 1
+![](https://github.com/N-Division-2019-2020-Even/Repo-11/blob/master/SUBSYSTEM%201.png?raw=true)
+
+## Subsystem 2
+![](https://github.com/N-Division-2019-2020-Even/Repo-11/blob/master/SUBSYSTEM%202.png?raw=true)
+
+## Subsystem 3
+![](https://github.com/N-Division-2019-2020-Even/Repo-11/blob/master/SUBSYSTEM%203.png?raw=true)
+
+## Subsystem 4
+![](https://github.com/N-Division-2019-2020-Even/Repo-11/blob/master/SUBSYTEM%204.png?raw=true)
+
+### Entire System
 ![](https://github.com/N-Division-2019-2020-Even/Repo-11/blob/master/Screenshot%20(35).png)
 
 
