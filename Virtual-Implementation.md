@@ -28,6 +28,16 @@
 
 
 # Circuit Diagram
+## Subsystem 1
+![](https://github.com/N-Division-2019-2020-Even/Repo-11/blob/master/subsystem%201.jpg?raw=true)
+
+## Subsystem 2
+![](https://github.com/N-Division-2019-2020-Even/Repo-11/blob/master/subsystem%202.jpg?raw=true)
+ 
+## Subsytem 3 and Subsystem 4
+![](https://github.com/N-Division-2019-2020-Even/Repo-11/blob/master/subsystem%203.jpg?raw=true)
+
+## Entire System
 ![](https://github.com/N-Division-2019-2020-Even/Repo-11/blob/master/Circuit.png?raw=true)
 
 
